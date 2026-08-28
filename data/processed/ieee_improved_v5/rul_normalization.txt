@@ -1,0 +1,4 @@
+TRAIN_RUL_MAX=2773.0
+Normalization=RUL/TRAIN_RUL_MAX
+Inverse=prediction*TRAIN_RUL_MAX
+TargetTransformation=LINEAR

@@ -1,0 +1,13 @@
+MAE=666.136292
+RMSE=753.234774
+R2=-1.633117
+Correlation=-0.809614
+Actual_Min=0.000000
+Actual_Max=1607.000000
+Actual_Mean=803.500000
+Predicted_Min=215.641113
+Predicted_Max=1215.531494
+Predicted_Mean=653.603394
+Correlation=-0.809614
+TRAIN_RUL_MAX=2773.000000
+Normalization=RUL/TRAIN_RUL_MAX

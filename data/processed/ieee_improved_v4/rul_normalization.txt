@@ -1,0 +1,4 @@
+TRAIN_RUL_MAX=2773.0
+LOG_RUL_MAX=7.928045600874777
+Normalization=log1p(RUL)/log1p(TRAIN_RUL_MAX)
+Inverse=expm1(prediction*LOG_RUL_MAX)

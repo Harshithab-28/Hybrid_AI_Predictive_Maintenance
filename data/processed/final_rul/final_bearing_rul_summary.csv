@@ -1,0 +1,2 @@
+Bearing_ID,Samples,Actual_Mean_RUL,Model_Mean_RUL,Final_Mean_RUL,Actual_Final_RUL,Model_Final_RUL,Final_Predicted_RUL,Model_MAE,Final_MAE
+Bearing3_2,1608,120.102615,119.76477,115.37933,0.0,19.43167,0.0,5.288622856140137,4.723273754119873
